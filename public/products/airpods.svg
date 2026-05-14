@@ -1,0 +1,16 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Case base -->
+  <rect x="40" y="80" width="120" height="80" rx="15" fill="#f5f5f5" stroke="#999" stroke-width="2"/>
+  <!-- Case top -->
+  <ellipse cx="100" cy="80" rx="60" ry="20" fill="#ffffff" stroke="#999" stroke-width="2"/>
+  <!-- Left AirPod -->
+  <ellipse cx="70" cy="70" rx="15" ry="35" fill="#ffffff" stroke="#ddd" stroke-width="2"/>
+  <ellipse cx="70" cy="75" rx="10" ry="15" fill="#f0f0f0"/>
+  <!-- Right AirPod -->
+  <ellipse cx="130" cy="70" rx="15" ry="35" fill="#ffffff" stroke="#ddd" stroke-width="2"/>
+  <ellipse cx="130" cy="75" rx="10" ry="15" fill="#f0f0f0"/>
+  <!-- Charging dots -->
+  <circle cx="95" cy="140" r="2" fill="#999"/>
+  <circle cx="100" cy="140" r="2" fill="#999"/>
+  <circle cx="105" cy="140" r="2" fill="#999"/>
+</svg>
